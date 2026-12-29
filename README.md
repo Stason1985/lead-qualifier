@@ -19,7 +19,7 @@ npx -y skills add Stason1985/lead-qualifier
 - CLI: `python3 skills/lead-qualifier/scripts/lead-qualifier.py --help`
 - Оффлайн-демо: `python3 skills/lead-qualifier/scripts/lead-qualifier.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp`
-- npm: `npx -y lead-qualifier-spru`
+- npm: `npx -y @szhmi/lead-qualifier-spru` (имя без области `lead-qualifier-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 

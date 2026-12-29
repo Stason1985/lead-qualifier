@@ -1,0 +1,24 @@
+{
+  "name": "lead-qualifier",
+  "version": "0.1.0",
+  "description": "Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/lead-qualifier",
+  "license": "MIT",
+  "keywords": [
+    "lead-qualifier",
+    "lead",
+    "scoring",
+    "qualify",
+    "заявки",
+    "лиды",
+    "скоринг",
+    "воронка"
+  ],
+  "skills": [
+    "./skills/lead-qualifier"
+  ]
+}

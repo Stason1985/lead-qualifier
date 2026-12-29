@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/lead-qualifier",
+  "version": "0.1.0",
+  "description": "Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской.",
+  "title": "Lead Qualifier — скоринг и квалификация лидов",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "lead-qualifier-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp"
+    }
+  ]
+}

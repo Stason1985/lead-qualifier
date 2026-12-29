@@ -1,0 +1,39 @@
+{
+  "name": "lead-qualifier-spru",
+  "version": "0.1.0",
+  "description": "Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "lead-qualifier",
+    "lead",
+    "scoring",
+    "qualify",
+    "заявки",
+    "лиды",
+    "скоринг",
+    "воронка"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/lead-qualifier.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "lead-qualifier-spru": "skills/lead-qualifier/scripts/lead-qualifier.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

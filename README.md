@@ -21,6 +21,12 @@ npx -y skills add Stason1985/lead-qualifier
 - MCP: `https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp`
 - npm: `npx -y lead-qualifier-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `lead_qualifier_run, lead_qualifier_demo, lead_qualifier_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
